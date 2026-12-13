@@ -1,0 +1,13 @@
+# Secrets
+pages/connect.php
+.env
+
+# Uploads and logs
+uploaded_files/
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
